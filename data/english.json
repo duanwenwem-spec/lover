@@ -1,0 +1,652 @@
+[
+  {
+    "id": 1,
+    "type": "single",
+    "question": "The speaker tried to ______ his long speech to leave time for questions.",
+    "options": {
+      "A": "condense",
+      "B": "exceed",
+      "C": "adjust",
+      "D": "confirm"
+    },
+    "answer": "A",
+    "explanation": "condense意为\"精简\"。演讲精简留出提问时间。"
+  },
+  {
+    "id": 2,
+    "type": "single",
+    "question": "His monthly spending has ______ his income, leading to a financial ______.",
+    "options": {
+      "A": "exceeded; deficit",
+      "B": "condensed; asset",
+      "C": "distinguished; option",
+      "D": "prolonged; persistence"
+    },
+    "answer": "A",
+    "explanation": "exceeded意为\"超出\"，deficit意为\"亏空\"。花销超支造成财务赤字。"
+  },
+  {
+    "id": 3,
+    "type": "single",
+    "question": "Only ______ staff are allowed to take charge of this important project.",
+    "options": {
+      "A": "competent",
+      "B": "random",
+      "C": "prolonged",
+      "D": "internal"
+    },
+    "answer": "A",
+    "explanation": "competent意为\"胜任的\"。只有合格员工负责项目。"
+  },
+  {
+    "id": 4,
+    "type": "single",
+    "question": "It is hard to ______ the twins who look nearly identical in appearance.",
+    "options": {
+      "A": "distinguish",
+      "B": "fulfill",
+      "C": "maximize",
+      "D": "survey"
+    },
+    "answer": "A",
+    "explanation": "distinguish意为\"区分\"。区分长相相似的双胞胎。"
+  },
+  {
+    "id": 5,
+    "type": "single",
+    "question": "Good communication skill is a valuable personal ______ in career development.",
+    "options": {
+      "A": "asset",
+      "B": "deficit",
+      "C": "magnificence",
+      "D": "aspiration"
+    },
+    "answer": "A",
+    "explanation": "asset意为\"宝贵财富\"。沟通能力是职场重要财富。"
+  },
+  {
+    "id": 6,
+    "type": "single",
+    "question": "We need ______ data to support our research conclusion.",
+    "options": {
+      "A": "precise",
+      "B": "stunning",
+      "C": "vigorous",
+      "D": "exceptional"
+    },
+    "answer": "A",
+    "explanation": "precise意为\"精准的\"。精准数据支撑科研结论。"
+  },
+  {
+    "id": 7,
+    "type": "single",
+    "question": "Years of practice improved his language ______ greatly.",
+    "options": {
+      "A": "proficiency",
+      "B": "persistence",
+      "C": "magnificence",
+      "D": "option"
+    },
+    "answer": "A",
+    "explanation": "proficiency意为\"熟练程度\"。长期练习提升语言熟练度。"
+  },
+  {
+    "id": 8,
+    "type": "single",
+    "question": "The ______ drought has destroyed most crops in this area.",
+    "options": {
+      "A": "prolonged",
+      "B": "random",
+      "C": "explicit",
+      "D": "strategic"
+    },
+    "answer": "A",
+    "explanation": "prolonged意为\"漫长持久的\"。长期干旱毁坏庄稼。"
+  },
+  {
+    "id": 9,
+    "type": "single",
+    "question": "Many tourists were lost in admiration at the natural ______ of the mountain.",
+    "options": {
+      "A": "magnificence",
+      "B": "aspiration",
+      "C": "asset",
+      "D": "proficiency"
+    },
+    "answer": "A",
+    "explanation": "magnificence意为\"壮丽宏伟\"。游客惊叹山川壮美。"
+  },
+  {
+    "id": 10,
+    "type": "single",
+    "question": "She likes to ______ online stores on weekends for new clothes.",
+    "options": {
+      "A": "browse",
+      "B": "condense",
+      "C": "provoke",
+      "D": "assign"
+    },
+    "answer": "A",
+    "explanation": "browse意为\"浏览\"。周末浏览网购店铺。"
+  },
+  {
+    "id": 11,
+    "type": "single",
+    "question": "The official ______ the latest result of the city’s population survey yesterday.",
+    "options": {
+      "A": "released",
+      "B": "confirmed",
+      "C": "recruited",
+      "D": "endured"
+    },
+    "answer": "A",
+    "explanation": "released意为\"发布\"。官方发布人口调研数据。"
+  },
+  {
+    "id": 12,
+    "type": "single",
+    "question": "This ______ magazine always reports true and reliable news.",
+    "options": {
+      "A": "reputable",
+      "B": "flexible",
+      "C": "internal",
+      "D": "random"
+    },
+    "answer": "A",
+    "explanation": "reputable意为\"口碑优良的\"。靠谱杂志社报道真实新闻。"
+  },
+  {
+    "id": 13,
+    "type": "single",
+    "question": "Her lifelong ______ is to become a professional painter with unique ______ taste.",
+    "options": {
+      "A": "aspiration; artistic",
+      "B": "persistence; stunning",
+      "C": "option; vigorous",
+      "D": "asset; explicit"
+    },
+    "answer": "A",
+    "explanation": "aspiration意为\"志向\"，artistic意为\"艺术的\"。毕生理想成为有艺术审美的画家。"
+  },
+  {
+    "id": 14,
+    "type": "single",
+    "question": "Don’t ______ conflicts by using rude words during cooperation.",
+    "options": {
+      "A": "provoke",
+      "B": "fulfill",
+      "C": "maximize",
+      "D": "adjust"
+    },
+    "answer": "A",
+    "explanation": "provoke意为\"挑起（矛盾）\"。不要恶语挑起争执。"
+  },
+  {
+    "id": 15,
+    "type": "single",
+    "question": "The manager will ______ different tasks to each member of the team.",
+    "options": {
+      "A": "assign",
+      "B": "endure",
+      "C": "exhibit",
+      "D": "recruit"
+    },
+    "answer": "A",
+    "explanation": "assign意为\"分配\"。管理者给组员分配任务。"
+  },
+  {
+    "id": 16,
+    "type": "single",
+    "question": "You need a ______ schedule so you can change plans in case of emergency.",
+    "options": {
+      "A": "flexible",
+      "B": "prolonged",
+      "C": "precise",
+      "D": "exceptional"
+    },
+    "answer": "A",
+    "explanation": "flexible意为\"灵活的\"。灵活日程便于临时更改计划。"
+  },
+  {
+    "id": 17,
+    "type": "single",
+    "question": "The rising price trend is ______ to the change of people’s consumption level.",
+    "options": {
+      "A": "parallel",
+      "B": "internal",
+      "C": "random",
+      "D": "strategic"
+    },
+    "answer": "A",
+    "explanation": "parallel意为\"平行的、同步的\"。物价走势和消费水平变化同步。"
+  },
+  {
+    "id": 18,
+    "type": "single",
+    "question": "It takes great ______ to keep learning a difficult skill year after year.",
+    "options": {
+      "A": "persistence",
+      "B": "magnificence",
+      "C": "proficiency",
+      "D": "asset"
+    },
+    "answer": "A",
+    "explanation": "persistence意为\"毅力\"。长年钻研技能需要毅力。"
+  },
+  {
+    "id": 19,
+    "type": "single",
+    "question": "The company plans to ______ more young talents for the new department.",
+    "options": {
+      "A": "recruit",
+      "B": "endure",
+      "C": "exhibit",
+      "D": "condense"
+    },
+    "answer": "A",
+    "explanation": "recruit意为\"招募\"。公司为新部门招聘人才。"
+  },
+  {
+    "id": 20,
+    "type": "single",
+    "question": "The scenery along the coastal road is absolutely ______.",
+    "options": {
+      "A": "stunning",
+      "B": "vigorous",
+      "C": "explicit",
+      "D": "random"
+    },
+    "answer": "A",
+    "explanation": "stunning意为\"绝美动人的\"。沿海风光美不胜收。"
+  },
+  {
+    "id": 21,
+    "type": "single",
+    "question": "Regular and ______ exercise helps build up people’s physical fitness.",
+    "options": {
+      "A": "vigorous",
+      "B": "prolonged",
+      "C": "precise",
+      "D": "internal"
+    },
+    "answer": "A",
+    "explanation": "vigorous意为\"高强度的\"。规律高强度运动强身健体。"
+  },
+  {
+    "id": 22,
+    "type": "single",
+    "question": "We must ______ our dreams instead of giving up easily.",
+    "options": {
+      "A": "chase",
+      "B": "provoke",
+      "C": "browse",
+      "D": "confirm"
+    },
+    "answer": "A",
+    "explanation": "chase意为\"追逐\"。坚守追逐梦想。"
+  },
+  {
+    "id": 23,
+    "type": "single",
+    "question": "He has ______ talent in music and won many national awards.",
+    "options": {
+      "A": "exceptional",
+      "B": "random",
+      "C": "flexible",
+      "D": "prolonged"
+    },
+    "answer": "A",
+    "explanation": "exceptional意为\"出众的\"。天赋出众斩获多个奖项。"
+  },
+  {
+    "id": 24,
+    "type": "single",
+    "question": "The teacher gave us ______ rules so we knew exactly what to do.",
+    "options": {
+      "A": "explicit",
+      "B": "strategic",
+      "C": "stunning",
+      "D": "reputable"
+    },
+    "answer": "A",
+    "explanation": "explicit意为\"清晰明确的\"。细则规定清晰易懂。"
+  },
+  {
+    "id": 25,
+    "type": "single",
+    "question": "We should try our best to ______ our potential in every opportunity.",
+    "options": {
+      "A": "maximize",
+      "B": "fulfill",
+      "C": "condense",
+      "D": "exceed"
+    },
+    "answer": "A",
+    "explanation": "maximize意为\"最大化\"。抓住机遇最大化个人潜能。"
+  },
+  {
+    "id": 26,
+    "type": "single",
+    "question": "We use ______ thinking to make long-term development plans for the firm.",
+    "options": {
+      "A": "strategic",
+      "B": "random",
+      "C": "precise",
+      "D": "prolonged"
+    },
+    "answer": "A",
+    "explanation": "strategic意为\"战略性的\"。战略思维制定长期规划。"
+  },
+  {
+    "id": 27,
+    "type": "single",
+    "question": "The doctor said the illness ______ happens in aged patients.",
+    "options": {
+      "A": "typically",
+      "B": "resolutely",
+      "C": "adequately",
+      "D": "internally"
+    },
+    "answer": "A",
+    "explanation": "typically意为\"通常、一般\"。这类病症多见于老年人。"
+  },
+  {
+    "id": 28,
+    "type": "single",
+    "question": "He decided ______ to give up bad living habits for future health.",
+    "options": {
+      "A": "resolutely",
+      "B": "adequately",
+      "C": "precisely",
+      "D": "flexibly"
+    },
+    "answer": "A",
+    "explanation": "resolutely意为\"坚决地\"。下定决心改掉陋习。"
+  },
+  {
+    "id": 29,
+    "type": "single",
+    "question": "The equipment was not ______ checked before being put into use.",
+    "options": {
+      "A": "adequately",
+      "B": "exceptionally",
+      "C": "randomly",
+      "D": "artistically"
+    },
+    "answer": "A",
+    "explanation": "adequately意为\"充分地、完备地\"。设备投产前未做全面检查。"
+  },
+  {
+    "id": 30,
+    "type": "single",
+    "question": "It is our duty to ______ the promise we have made to customers.",
+    "options": {
+      "A": "fulfill",
+      "B": "chase",
+      "C": "provoke",
+      "D": "confirm"
+    },
+    "answer": "A",
+    "explanation": "fulfill意为\"兑现、实现\"。兑现对顾客许下的承诺。"
+  },
+  {
+    "id": 31,
+    "type": "single",
+    "question": "As children, we ______ visit our aging parents regularly out of filial piety.",
+    "options": {
+      "A": "are obliged to",
+      "B": "are allergic to",
+      "C": "get lost",
+      "D": "look upon…as"
+    },
+    "answer": "A",
+    "explanation": "are obliged to意为\"有义务\"。出于孝道理应定期探望长辈。"
+  },
+  {
+    "id": 32,
+    "type": "single",
+    "question": "I ______ seafood, so I never eat shrimp or crabs.",
+    "options": {
+      "A": "am allergic to",
+      "B": "run into",
+      "C": "become attracted to",
+      "D": "get serious about"
+    },
+    "answer": "A",
+    "explanation": "am allergic to意为\"对…过敏\"。海鲜过敏不吃鱼虾。"
+  },
+  {
+    "id": 33,
+    "type": "single",
+    "question": "I ______ an old high school friend when shopping downtown last Sunday.",
+    "options": {
+      "A": "ran into",
+      "B": "got lost",
+      "C": "picked his brains",
+      "D": "let him down"
+    },
+    "answer": "A",
+    "explanation": "ran into意为\"偶遇\"。逛街偶遇老同学。"
+  },
+  {
+    "id": 34,
+    "type": "single",
+    "question": "You must learn to ______ facts ______ personal opinions while reading articles.",
+    "options": {
+      "A": "distinguish; between",
+      "B": "tap; into",
+      "C": "take; for granted",
+      "D": "pass; down"
+    },
+    "answer": "A",
+    "explanation": "distinguish between意为\"区分…与…\"。阅读分清事实和主观观点。"
+  },
+  {
+    "id": 35,
+    "type": "single",
+    "question": "Vegetables ______ local farmlands taste fresher than those from supermarkets.",
+    "options": {
+      "A": "fresh from",
+      "B": "in awe",
+      "C": "not up to par",
+      "D": "obsessed with"
+    },
+    "answer": "A",
+    "explanation": "fresh from意为\"产自…\"。田间直供蔬菜更新鲜。"
+  },
+  {
+    "id": 36,
+    "type": "single",
+    "question": "Don’t ______ your parents’ love and care all the time.",
+    "options": {
+      "A": "take it for granted that",
+      "B": "strive for",
+      "C": "for the sake of",
+      "D": "be based on"
+    },
+    "answer": "A",
+    "explanation": "take it for granted that意为\"视作理所当然\"。切勿漠视父母的付出。"
+  },
+  {
+    "id": 37,
+    "type": "single",
+    "question": "She ______ painting and spends all spare time on creating works.",
+    "options": {
+      "A": "has a passion for",
+      "B": "is entrusted to",
+      "C": "holes up",
+      "D": "stays on"
+    },
+    "answer": "A",
+    "explanation": "has a passion for意为\"酷爱\"。酷爱绘画，课余潜心创作。"
+  },
+  {
+    "id": 38,
+    "type": "single",
+    "question": "All our efforts will ______ when we finally achieve our set goals.",
+    "options": {
+      "A": "pay off",
+      "B": "let down",
+      "C": "throw out",
+      "D": "turn out"
+    },
+    "answer": "A",
+    "explanation": "pay off意为\"得到回报\"。所有付出终将收获成果。"
+  },
+  {
+    "id": 39,
+    "type": "single",
+    "question": "We still ______ the original cooperation principle with our partners.",
+    "options": {
+      "A": "remain committed to",
+      "B": "catch one’s eye",
+      "C": "in urgent need of",
+      "D": "pass down"
+    },
+    "answer": "A",
+    "explanation": "remain committed to意为\"坚守\"。坚守原有合作准则。"
+  },
+  {
+    "id": 40,
+    "type": "single",
+    "question": "I plan to ______ at home on rainy days and read my favorite novels.",
+    "options": {
+      "A": "hole up",
+      "B": "get lost",
+      "C": "pick one’s brains",
+      "D": "be in awe"
+    },
+    "answer": "A",
+    "explanation": "hole up意为\"闭门居家\"。雨天宅家看书。"
+  },
+  {
+    "id": 41,
+    "type": "single",
+    "question": "We can ______ our inner potential through constant practice.",
+    "options": {
+      "A": "tap into",
+      "B": "pass down",
+      "C": "throw out",
+      "D": "get lost"
+    },
+    "answer": "A",
+    "explanation": "tap into意为\"挖掘（潜能）\"。坚持练习挖掘自身潜力。"
+  },
+  {
+    "id": 42,
+    "type": "single",
+    "question": "The old stories were ______ from generation to generation by villagers.",
+    "options": {
+      "A": "passed down",
+      "B": "in urgent need of",
+      "C": "got serious about",
+      "D": "looked upon as"
+    },
+    "answer": "A",
+    "explanation": "passed down意为\"代代相传\"。民间故事靠村民代代传承。"
+  },
+  {
+    "id": 43,
+    "type": "single",
+    "question": "The whole team is ______ new equipment to improve working efficiency.",
+    "options": {
+      "A": "in urgent need of",
+      "B": "obsessed with",
+      "C": "in awe of",
+      "D": "not up to par"
+    },
+    "answer": "A",
+    "explanation": "in urgent need of意为\"急需\"。团队急需新设备提升效率。"
+  },
+  {
+    "id": 44,
+    "type": "single",
+    "question": "Never ______ your teachers who have devoted time to helping you.",
+    "options": {
+      "A": "let down",
+      "B": "turn out",
+      "C": "pick their brains",
+      "D": "throw out"
+    },
+    "answer": "A",
+    "explanation": "let down意为\"使失望\"。不要辜负悉心教导你的老师。"
+  },
+  {
+    "id": 45,
+    "type": "single",
+    "question": "Many young people are ______ short videos and waste plenty of spare time.",
+    "options": {
+      "A": "obsessed with",
+      "B": "passionate about",
+      "C": "in awe",
+      "D": "fresh from"
+    },
+    "answer": "A",
+    "explanation": "obsessed with意为\"沉迷\"。年轻人沉迷短视频浪费时间。"
+  },
+  {
+    "id": 46,
+    "type": "single",
+    "question": "I often ______ of experienced seniors to learn useful experience.",
+    "options": {
+      "A": "pick the brains",
+      "B": "stay on",
+      "C": "be entrusted to",
+      "D": "get serious about"
+    },
+    "answer": "A",
+    "explanation": "pick their brains意为\"请教取经\"。向前辈请教吸取经验。"
+  },
+  {
+    "id": 47,
+    "type": "single",
+    "question": "His exam results were ______, so he made up his mind to study harder.",
+    "options": {
+      "A": "not up to par",
+      "B": "in awe",
+      "C": "for the sake of",
+      "D": "based on"
+    },
+    "answer": "A",
+    "explanation": "not up to par意为\"不达标准\"。成绩不理想所以发奋学习。"
+  },
+  {
+    "id": 48,
+    "type": "single",
+    "question": "We ______ our dreams and never stop moving forward.",
+    "options": {
+      "A": "strive for",
+      "B": "become attracted to",
+      "C": "get lost",
+      "D": "fresh from"
+    },
+    "answer": "A",
+    "explanation": "strive for意为\"奋力追求\"。追逐理想永不停止。"
+  },
+  {
+    "id": 49,
+    "type": "single",
+    "question": "The beautiful sunset ______ during my trip to the coast.",
+    "options": {
+      "A": "caught my eye",
+      "B": "stayed on",
+      "C": "was entrusted to",
+      "D": "got serious about"
+    },
+    "answer": "A",
+    "explanation": "caught my eye意为\"吸引目光\"。旅途日落美景引人注目。"
+  },
+  {
+    "id": 50,
+    "type": "single",
+    "question": "Judging from the result, everything ______ to be perfect in the end.",
+    "options": {
+      "A": "turned out",
+      "B": "was based on",
+      "C": "for the sake of",
+      "D": "in awe of"
+    },
+    "answer": "A",
+    "explanation": "turned out意为\"结果是\"。事情最后进展一切顺利。"
+  }
+]
